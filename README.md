@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# multi-agent-ai-data-analyst
-Multi-Agent AI Data Analyst using LangGraph, Groq, Python and Streamlit.
-=======
 # Multi-Agent AI Data Analyst
 
 An LLM-powered multi-agent analytics application that analyses customer data, identifies potential churn risks, detects early warning signals, and generates personalised customer retention strategies.
@@ -227,4 +223,4 @@ Feature branch: `feature/multi-agent-ai-analyst`
 ## Author
 
 Developed as a hands-on Generative AI and multi-agent analytics project to explore LLM-based data analysis, agent orchestration, structured AI outputs, and interactive business intelligence applications.
->>>>>>> feature/multi-agent-ai-analyst
+
